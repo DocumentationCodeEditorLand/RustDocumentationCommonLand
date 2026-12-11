@@ -1,2 +1,2 @@
-window.ALL_CRATES = ["CommonLibrary"];
-//{"start":21,"fragment_lengths":[15]}
+window.ALL_CRATES = [{"c":"CommonLibrary"}];
+//{"start":21,"fragment_lengths":[21]}
